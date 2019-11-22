@@ -25,13 +25,6 @@
 # ⮕ 17, 18, 19, 20.
 # Lógica:  
 # ⮕ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16.
-
-### Descomposición de las historias de usuario como tareas 
-1. Programar interfaz básica para el manejo de los Grafos, Nodos y Aristas.
-2. Programar y configurar la página web y sus respectivos códigos.
-3. Programar Grafos.
-4. Programar Nodos.
-5. Programar Aristas.
     
   
   

@@ -19,13 +19,12 @@
 18. Yo como cliente quiero poder visualizar los grafos para conocerlos.
 19. Yo como cliente quiero poder visualizar la información de los nodos para conocerla.
 20. Yo como cliente quiero poder visualizar las aristas de los nodos para conocerlas.
-![](https://raw.githubusercontent.com/diabloget/Datos-1/master/Diagramas%20de%20la%20materia/Bubble.jpeg)
-
+  
 ### Features
-# Interfaz Gráfica:    
-# ⮕ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16.
+# Gráfica:    
+# ⮕ 17, 18, 19, 20.
 # Lógica:  
-# ⮕ 
+# ⮕ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16.
     
   
   

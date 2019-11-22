@@ -1,4 +1,4 @@
-# Algoritmos entorno a los Gráfos.
+### Algoritmos entorno a los Gráfos.
 **Crear un Grafo**
 Algoritmo que crea un grafo, el cual tiene o tendrá nodos asignados a él.
 

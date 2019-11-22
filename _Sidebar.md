@@ -2,7 +2,7 @@
 
 *[Descripción del Problema](https://github.com/ProyectoTEC/Proyecto03/wiki/Descripci%C3%B3n-del-Problema.)
 
-*[Historias de Usuario & Features & Tareas](https://github.com/ProyectoTEC/Proyecto03/wiki/Historias-de-Usuario)
+*[Historias de Usuario & Features](https://github.com/ProyectoTEC/Proyecto03/wiki/Historias-de-Usuario)
 
 *[Diagramas](https://github.com/ProyectoTEC/Proyecto03/wiki/Diagramas)
 

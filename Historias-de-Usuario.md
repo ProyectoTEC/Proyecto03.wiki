@@ -3,7 +3,7 @@
 2. Yo como cliente quiero poder recibir la lista de grafos para conocerlos. 
 3. Yo como cliente quiero poder eliminar los grafos al no necesitarlos más.
 4. Yo como cliente quiero poder recibir un grafo específico según una ID.
-5. Yo como cliente quiero poder elimianr un grafo específico por su ID para mantener orden.
+5. Yo como cliente quiero poder eliminar un grafo específico por su ID para mantener orden.
 6. Yo como cliente quiero poder crear un nuevo nodo en un grafo específico para añadirle información.
 7. Yo como cliente quiero poder recibir la lista de nodos dentro de un grafo para conocerlos.
 8. Yo como cliente quiero poder cambiar la información de uno de los nodos de un grafo para actualizarla.

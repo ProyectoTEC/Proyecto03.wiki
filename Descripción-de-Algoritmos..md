@@ -1,7 +1,7 @@
 ### Dijkstra.
 Algoritmo que busca el camino o las conexiones más cortas entre dos nodos pertenecientes a un grafo específico.
 
-### Algoritmos entorno a los Gráfos.
+### Algoritmos entorno a los Grafos.
 **Crear un Grafo**
 Algoritmo que crea un grafo, el cual tiene o tendrá nodos asignados a él.
 

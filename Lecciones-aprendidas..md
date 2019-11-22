@@ -1,2 +1,2 @@
-**Distancia**
-Sin duda la lejanía entre las viviendas de los miembros del grupo no permite la reunión o trabajo en equipo diario, por lo que se debe trabajar a distancia, lo cual causó problemas de coordinación a la hora de desarollar el proyecto. Se recomienda discutir días específicos para reunirse o dedicar ciertas horas a mera coordinación.
+**Distancia**  
+_Sin duda la lejanía entre las viviendas de los miembros del grupo no permite la reunión o trabajo en equipo diario, por lo que se debe trabajar a distancia, lo cual causó problemas de coordinación a la hora de desarollar el proyecto. Se recomienda discutir días específicos para reunirse o dedicar ciertas horas a mera coordinación._

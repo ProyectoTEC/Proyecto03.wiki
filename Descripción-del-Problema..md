@@ -1,1 +1,1 @@
-**El OIJ le ha solicitado a su equipo de trabajo, el diseño y la implementación de un REST API que les permita modelar  grafos para  el  análisis  criminológico  de  casos.  El  OIJ  busca  utilizar  este  API  como  la  capa fundamental de sus sistemas.**
+**El OIJ le ha solicitado a su equipo de trabajo, el diseño y la implementación de un REST API que les permita modelar  grafos para  el  análisis  criminológic_o  de  casos_.  El  OIJ  busca  utilizar  este  API  como  la  capa fundamental de sus sistemas.**

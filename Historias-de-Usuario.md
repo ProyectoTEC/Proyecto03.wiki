@@ -14,7 +14,7 @@
 13. Yo como cliente quiero poder crear una nueva arista para conectar nodos con ella.
 14. Yo como cliente quiero poder eliminar una arista para eliminar así la conexión de nodos.
 15. Yo como cliente quiero poder obtener los nodos ordenados por su grado promedio para conocer dicho orden.
-16. Yo como cliente quiero poder obtener la ruda más corta entre dos nodos para conocerla.
+16. Yo como cliente quiero poder obtener la ruta más corta entre dos nodos para conocerla.
 17. Yo como cliente quiero botones para poder ejecutar cada uno de los métodos creados.
 18. Yo como cliente quiero poder visualizar los grafos para conocerlos.
 19. Yo como cliente quiero poder visualizar la información de los nodos para conocerla.

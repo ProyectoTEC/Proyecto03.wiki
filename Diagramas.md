@@ -4,3 +4,5 @@
 ![Arqui](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20proyecto%203/Diagrama%20de%20arqui.png)
 ### Diagrama de Clases
 ![Clases](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20proyecto%203/Diagrama%20de%20clases.png)
+### Diagrama de Criticalidad
+![Criticalidad ](https://github.com/diabloget/Datos-1/blob/master/Diagramas%20proyecto%203/Diagrama%20de%20criticalidad.png)
